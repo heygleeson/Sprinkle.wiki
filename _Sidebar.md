@@ -2,7 +2,7 @@
 - [Home](Home)
 - [Getting Started](GettingStarted)
 
-## Function Index
+## Classes
 - [ParticleSystem](System)
 - [ParticleEmitter](Emitter)
 - [ParticleType](Type)
