@@ -1,5 +1,4 @@
-## ParticleSystem
-
+## Index
 **Basic Methods**
 + [.exists()](#exists)
 + [.clear()](#clear)
