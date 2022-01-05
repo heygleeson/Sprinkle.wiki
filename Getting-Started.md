@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Install
 1. [Download the latest .yymps here]()
 2. Install the package by drag+dropping into the IDE, or by navigating to "Tools > Import Local Package". 
