@@ -10,7 +10,7 @@ While this library contains *extensive JSDoc documentation*, this wiki will help
 > **Sprinkle** is supported for all platforms.
 
 # Function Index
-## [ParticleSystem( [autoUpdate] , [autoDraw] )]()
+## [ParticleSystem()]()
 
 **Basic Methods**
 + [.exists()]()
